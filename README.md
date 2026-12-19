@@ -1,1 +1,2 @@
-# Firenook-A-faster-drop-in-for-the-Firebase-emulators
+# Firenook-A-faster-drop-in-for-the-Firebase-emulators  
+https://firenook.dev/
